@@ -1,6 +1,8 @@
 # OWAR 2026 Live Results
 
-The public results site keeps the existing OWAR visual design and is served on Byte-Me port **6543**. It imports only a single RaceTec RDF export from a private shared folder.
+The public results site keeps the existing OWAR visual design and is served on host port **6543**. It imports only a single RaceTec RDF export from a private shared folder.
+
+**Current source revision:** [53f996a](https://github.com/adamrfreeman644/Results-Page/commit/53f996ac65f2f787215b5b164fa127bf985f6235), which displays elapsed time in team standings. Frontend stylesheet build marker: `20261005.01`. Confirm the served asset version after redeployment. This is the original single-event site; the separate [Result_Page](https://github.com/adamrfreeman644/Result_Page) repository is the multi-event site (port 6544).
 
 ## What it does
 
